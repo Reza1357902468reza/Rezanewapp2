@@ -1,0 +1,21 @@
+name: secure_qr_pdf_app
+description: Secure QR PDF and Web opener app using Flutter.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  mobile_scanner: ^5.2.3
+  webview_flutter: ^4.8.0
+  syncfusion_flutter_pdfviewer: ^26.2.14
+  cryptography: ^2.7.0
+  path_provider: ^2.1.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/encrypted_pdfs/
